@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 边到边（edge-to-edge）主题：无 ActionBar，内容绘制在系统栏下方 -->
+    <style name="Theme.DouDizhu" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

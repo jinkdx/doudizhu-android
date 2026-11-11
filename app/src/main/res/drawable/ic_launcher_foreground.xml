@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 左边的牌（红心） -->
+    <group
+        android:pivotX="43"
+        android:pivotY="64"
+        android:rotation="-12">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M33,48 H53 A3,3 0 0 1 56,51 V77 A3,3 0 0 1 53,80 H33 A3,3 0 0 1 30,77 V51 A3,3 0 0 1 33,48 Z" />
+        <path
+            android:fillColor="#E53935"
+            android:pathData="M43,64 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    </group>
+
+    <!-- 右边的牌（黑桃） -->
+    <group
+        android:pivotX="65"
+        android:pivotY="64"
+        android:rotation="12">
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M55,48 H75 A3,3 0 0 1 78,51 V77 A3,3 0 0 1 75,80 H55 A3,3 0 0 1 52,77 V51 A3,3 0 0 1 55,48 Z" />
+        <path
+            android:fillColor="#212121"
+            android:pathData="M65,64 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0" />
+    </group>
+
+    <!-- 地主皇冠 -->
+    <path
+        android:fillColor="#FFD34F"
+        android:pathData="M32,46 L36,28 L44,37 L52,22 L60,37 L68,28 L72,46 Z" />
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M32,46 H72 V52 H32 Z" />
+</vector>
